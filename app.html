@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard | Nexus Intel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="app.css">
+    <link rel="stylesheet" href="extra_styles.css">
+</head>
+
+<body>
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 4L36 12V28L20 36L4 28V12L20 4Z" stroke="url(#logo-gradient)" stroke-width="2"
+                            fill="none" />
+                        <path d="M20 12L28 16V24L20 28L12 24V16L20 12Z" fill="url(#logo-gradient)" />
+                        <defs>
+                            <linearGradient id="logo-gradient" x1="4" y1="4" x2="36" y2="36">
+                                <stop offset="0%" stop-color="#6366f1" />
+                                <stop offset="100%" stop-color="#a855f7" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <span class="logo-text">Nexus<span class="logo-accent">Intel</span></span>
+            </a>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="#dashboard" class="nav-item active" data-page="dashboard">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="7" height="7" />
+                    <rect x="14" y="3" width="7" height="7" />
+                    <rect x="14" y="14" width="7" height="7" />
+                    <rect x="3" y="14" width="7" height="7" />
+                </svg>
+                <span>Dashboard</span>
+            </a>
+            <a href="#competitors" class="nav-item" data-page="competitors">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                    <circle cx="9" cy="7" r="4" />
+                    <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                </svg>
+                <span>Competitors</span>
+            </a>
+            <a href="#battlecards" class="nav-item" data-page="battlecards">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="18" height="18" rx="2" />
+                    <path d="M9 9h6M9 13h6M9 17h4" />
+                </svg>
+                <span>Battlecards</span>
+            </a>
+            <a href="#alerts" class="nav-item" data-page="alerts">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+                    <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+                </svg>
+                <span>Alerts</span>
+                <span class="nav-badge" id="alerts-badge">2</span>
+            </a>
+            <a href="#analytics" class="nav-item" data-page="analytics">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 20V10M6 20V4M18 20v-6" />
+                </svg>
+                <span>Analytics</span>
+            </a>
+            <a href="#library" class="nav-item" data-page="library">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                </svg>
+                <span>Library</span>
+            </a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <a href="#settings" class="nav-item" data-page="settings">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="3" />
+                    <path
+                        d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z" />
+                </svg>
+                <span>Settings</span>
+            </a>
+            <div class="user-menu" id="user-menu">
+                <div class="user-avatar" id="user-avatar">DU</div>
+                <div class="user-info">
+                    <span class="user-name" id="user-name">Demo User</span>
+                    <span class="user-plan">7-day trial</span>
+                </div>
+                <button class="logout-btn" onclick="logout()" title="Logout">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4" />
+                        <polyline points="16 17 21 12 16 7" />
+                        <line x1="21" y1="12" x2="9" y2="12" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Header -->
+        <header class="main-header">
+            <div class="header-left">
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12" />
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <line x1="3" y1="18" x2="21" y2="18" />
+                    </svg>
+                </button>
+                <div class="search-box">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="m21 21-4.35-4.35" />
+                    </svg>
+                    <input type="text" placeholder="Search competitors, battlecards..." id="global-search">
+                </div>
+            </div>
+            <div class="header-right">
+                <button class="header-btn notification-btn" id="notification-btn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+                        <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+                    </svg>
+                    <span class="notification-dot"></span>
+                </button>
+                <button class="header-btn" onclick="window.open('index.html', '_blank')">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="M12 16v-4M12 8h.01" />
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <!-- Page Content Container -->
+        <div class="page-container" id="page-container">
+            <!-- Dashboard Page -->
+            <div class="page active" id="page-dashboard">
+                <div class="page-header">
+                    <div>
+                        <h1 class="page-title">Dashboard</h1>
+                        <p class="page-subtitle">Welcome back! Here's what's happening with your competitors.</p>
+                    </div>
+                    <div class="page-actions">
+                        <button class="btn btn-outline" onclick="showAddCompetitorModal()">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="5" x2="12" y2="19" />
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                            </svg>
+                            Add Competitor
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Stats Row -->
+                <div class="stats-row">
+                    <div class="stat-card">
+                        <div class="stat-icon blue">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                <circle cx="9" cy="7" r="4" />
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                            </svg>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-value" id="stat-competitors">0</span>
+                            <span class="stat-label">Competitors Tracked</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon purple">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="2" />
+                                <path d="M9 9h6M9 13h6M9 17h4" />
+                            </svg>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-value" id="stat-battlecards">0</span>
+                            <span class="stat-label">Active Battlecards</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon green">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="23 6 13.5 15.5 8.5 10.5 1 18" />
+                                <polyline points="17 6 23 6 23 12" />
+                            </svg>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-value" id="stat-winrate">0%</span>
+                            <span class="stat-label">Win Rate</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon orange">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+                                <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+                            </svg>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-value" id="stat-alerts">0</span>
+                            <span class="stat-label">New Alerts</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Main Grid -->
+                <div class="dashboard-grid">
+                    <!-- Recent Insights -->
+                    <div class="card insights-card">
+                        <div class="card-header">
+                            <h3 class="card-title">Recent Insights</h3>
+                            <a href="#alerts" class="card-link" onclick="navigateTo('alerts')">View all →</a>
+                        </div>
+                        <div class="insights-list" id="insights-list">
+                            <!-- Insights will be populated by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Win Rate Chart -->
+                    <div class="card chart-card">
+                        <div class="card-header">
+                            <h3 class="card-title">Win Rate by Competitor</h3>
+                        </div>
+                        <div class="chart-container" id="winrate-chart">
+                            <!-- Chart will be rendered by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Top Competitors -->
+                    <div class="card competitors-card">
+                        <div class="card-header">
+                            <h3 class="card-title">Top Competitors</h3>
+                            <a href="#competitors" class="card-link" onclick="navigateTo('competitors')">View all →</a>
+                        </div>
+                        <div class="competitors-list" id="top-competitors">
+                            <!-- Competitors will be populated by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Quick Actions -->
+                    <div class="card quick-actions-card">
+                        <div class="card-header">
+                            <h3 class="card-title">Quick Actions</h3>
+                        </div>
+                        <div class="quick-actions">
+                            <button class="quick-action-btn" onclick="showAddCompetitorModal()">
+                                <div class="action-icon blue">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                        <circle cx="8.5" cy="7" r="4" />
+                                        <line x1="20" y1="8" x2="20" y2="14" />
+                                        <line x1="23" y1="11" x2="17" y2="11" />
+                                    </svg>
+                                </div>
+                                <span>Add Competitor</span>
+                            </button>
+                            <button class="quick-action-btn" onclick="showAddBattlecardModal()">
+                                <div class="action-icon purple">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                                        <polyline points="14 2 14 8 20 8" />
+                                        <line x1="12" y1="18" x2="12" y2="12" />
+                                        <line x1="9" y1="15" x2="15" y2="15" />
+                                    </svg>
+                                </div>
+                                <span>Create Battlecard</span>
+                            </button>
+                            <button class="quick-action-btn" onclick="showAddDealModal()">
+                                <div class="action-icon green">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <line x1="12" y1="1" x2="12" y2="23" />
+                                        <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                                    </svg>
+                                </div>
+                                <span>Log Deal</span>
+                            </button>
+                            <button class="quick-action-btn" onclick="navigateTo('library')">
+                                <div class="action-icon orange">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                                        <polyline points="14 2 14 8 20 8" />
+                                    </svg>
+                                </div>
+                                <span>Add to Library</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Competitors Page -->
+            <div class="page" id="page-competitors">
+                <div class="page-header">
+                    <div>
+                        <h1 class="page-title">Competitors</h1>
+                        <p class="page-subtitle">Track and analyze your competitive landscape.</p>
+                    </div>
+                    <div class="page-actions">
+                        <button class="btn btn-primary" onclick="showAddCompetitorModal()">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="5" x2="12" y2="19" />
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                            </svg>
+                            Add Competitor
+                        </button>
+                    </div>
+                </div>
+
+                <div class="competitors-table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Company</th>
+                                <th>Industry</th>
+                                <th>Size</th>
+                                <th>Threat Level</th>
+                                <th>Added</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody id="competitors-table-body">
+                            <!-- Populated by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Battlecards Page -->
+            <div class="page" id="page-battlecards">
+                <div class="page-header">
+                    <div>
+                        <h1 class="page-title">Battlecards</h1>
+                        <p class="page-subtitle">Equip your sales team with winning strategies.</p>
+                    </div>
+                    <div class="page-actions">
+                        <button class="btn btn-primary" onclick="showAddBattlecardModal()">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="5" x2="12" y2="19" />
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                            </svg>
+                            Create Battlecard
+                        </button>
+                    </div>
+                </div>
+
+                <div class="battlecards-grid" id="battlecards-grid">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+
+            <!-- Alerts Page -->
+            <div class="page" id="page-alerts">
+                <div class="page-header">
+                    <div>
+                        <h1 class="page-title">Alerts & Insights</h1>
+                        <p class="page-subtitle">Stay updated on competitor activities.</p>
+                    </div>
+                    <div class="page-actions">
+                        <button class="btn btn-outline" onclick="markAllAlertsRead()">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                            Mark All Read
+                        </button>
+                    </div>
+                </div>
+
+                <div class="alerts-list-full" id="alerts-list-full">
+                    <!-- Populated by JS -->
+                </div>
+            </div>
+
+            <!-- Analytics Page -->
+            <div class="page" id="page-analytics">
+                <div class="page-header">
+                    <div>
+                        <h1 class="page-title">Analytics</h1>
+                        <p class="page-subtitle">Track your competitive performance over time.</p>
+                    </div>
+                    <div class="page-actions">
+                        <button class="btn btn-primary" onclick="showAddDealModal()">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="5" x2="12" y2="19" />
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                            </svg>
+                            Log Deal
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Analytics Stats -->
+                <div class="stats-row">
+                    <div class="stat-card">
+                        <div class="stat-icon green">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="20 6 9 17 4 12" />
+                            </svg>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-value" id="analytics-wins">0</span>
+                            <span class="stat-label">Deals Won</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon red">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="18" y1="6" x2="6" y2="18" />
+                                <line x1="6" y1="6" x2="18" y2="18" />
+                            </svg>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-value" id="analytics-losses">0</span>
+                            <span class="stat-label">Deals Lost</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon blue">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="1" x2="12" y2="23" />
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                            </svg>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-value" id="analytics-revenue">$0</span>
+                            <span class="stat-label">Revenue Won</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon purple">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="23 6 13.5 15.5 8.5 10.5 1 18" />
+                            </svg>
+                        </div>
+                        <div class="stat-content">
+                            <span class="stat-value" id="analytics-winrate">0%</span>
+                            <span class="stat-label">Overall Win Rate</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deals Table -->
+                <div class="card">
+                    <div class="card-header">
+                        <h3 class="card-title">Deal History</h3>
+                    </div>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Deal Name</th>
+                                <th>Competitor</th>
+                                <th>Outcome</th>
+                                <th>Value</th>
+                                <th>Date</th>
+                                <th>Notes</th>
+                            </tr>
+                        </thead>
+                        <tbody id="deals-table-body">
+                            <!-- Populated by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Library Page -->
+            <div class="page" id="page-library">
+                <div class="page-header">
+                    <div>
+                        <h1 class="page-title">Knowledge Library</h1>
+                        <p class="page-subtitle">Centralized repository for competitive intelligence.</p>
+                    </div>
+                    <div class="page-actions">
+                        <button class="btn btn-primary" onclick="showAddResourceModal()">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="12" y1="5" x2="12" y2="19" />
+                                <line x1="5" y1="12" x2="19" y2="12" />
+                            </svg>
+                            Add Resource
+                        </button>
+                    </div>
+                </div>
+
+                <div class="library-grid" id="library-grid">
+                    <!-- Populated by JS -->
+                    <div class="empty-state">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                        </svg>
+                        <h3>No resources yet</h3>
+                        <p>Add documents, links, and notes to build your knowledge base.</p>
+                        <button class="btn btn-primary" onclick="showAddResourceModal()">Add First Resource</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Settings Page -->
+            <div class="page" id="page-settings">
+                <div class="page-header">
+                    <div>
+                        <h1 class="page-title">Settings</h1>
+                        <p class="page-subtitle">Manage your account and preferences.</p>
+                    </div>
+                </div>
+
+                <div class="settings-grid">
+                    <div class="card settings-card">
+                        <h3 class="card-title">Profile</h3>
+                        <div class="form-group">
+                            <label class="form-label">Name</label>
+                            <input type="text" class="form-input" id="settings-name">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-input" id="settings-email">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Company</label>
+                            <input type="text" class="form-input" id="settings-company">
+                        </div>
+                        <button class="btn btn-primary" onclick="saveSettings()">Save Changes</button>
+                    </div>
+
+                    <!-- Team Management Section -->
+                    <div class="card settings-card">
+                        <h3 class="card-title">Team Management</h3>
+                        <p class="text-sm text-muted mb-4">You have used <span id="team-count">1</span>/3 seats.</p>
+
+                        <div class="team-list" id="team-list">
+                            <!-- Populated by JS -->
+                        </div>
+
+                        <button class="btn btn-outline btn-sm w-full mt-4" onclick="showInviteModal()" id="invite-btn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16"
+                                height="16" style="margin-right: 6px;">
+                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                            </svg>
+                            Invite Team Member
+                        </button>
+                    </div>
+
+                    <div class="card settings-card">
+                        <h3 class="card-title">Payments & Wallet</h3>
+                        <div class="integration-list">
+                            <div class="integration-item">
+                                <div class="integration-info">
+                                    <span class="integration-name">Nostr Wallet Connect (NWC)</span>
+                                    <span class="integration-status disconnected" id="nwc-status">Not connected</span>
+                                </div>
+                                <button class="btn btn-outline btn-sm" onclick="showNWCModal()"
+                                    id="nwc-btn">Connect</button>
+                            </div>
+                        </div>
+                        <p class="text-sm text-muted mt-3">Connect your Lightning wallet (Breez, Alby) via NWC for
+                            seamless crypto payments.</p>
+                    </div>
+
+                    <div class="card settings-card">
+                        <h3 class="card-title">Integrations</h3>
+                        <div class="integration-list">
+                            <div class="integration-item">
+                                <div class="integration-info">
+                                    <span class="integration-name">Salesforce</span>
+                                    <span class="integration-status disconnected">Not connected</span>
+                                </div>
+                                <button class="btn btn-outline btn-sm">Connect</button>
+                            </div>
+                            <div class="integration-item">
+                                <div class="integration-info">
+                                    <span class="integration-name">Slack</span>
+                                    <span class="integration-status disconnected">Not connected</span>
+                                </div>
+                                <button class="btn btn-outline btn-sm">Connect</button>
+                            </div>
+                            <div class="integration-item">
+                                <div class="integration-info">
+                                    <span class="integration-name">HubSpot</span>
+                                    <span class="integration-status disconnected">Not connected</span>
+                                </div>
+                                <button class="btn btn-outline btn-sm">Connect</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card settings-card">
+                        <h3 class="card-title">Notifications</h3>
+                        <div class="toggle-group">
+                            <label class="toggle-label">
+                                <span>Email alerts for high-priority insights</span>
+                                <input type="checkbox" checked>
+                            </label>
+                            <label class="toggle-label">
+                                <span>Daily digest email</span>
+                                <input type="checkbox" checked>
+                            </label>
+                            <label class="toggle-label">
+                                <span>Weekly summary report</span>
+                                <input type="checkbox">
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="card settings-card">
+                        <h3 class="card-title">Data Management</h3>
+                        <div class="form-group">
+                            <label class="form-label">Import CRM Data</label>
+                            <p class="text-sm text-muted mb-2">Upload .csv or .doc files to import deals and
+                                competitors.</p>
+                            <button class="btn btn-outline w-full" onclick="showImportCRMModal()">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16"
+                                    height="16" style="margin-right: 8px;">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="17 8 12 3 7 8"></polyline>
+                                    <line x1="12" y1="3" x2="12" y2="15"></line>
+                                </svg>
+                                Upload CRM File
+                            </button>
+                        </div>
+                        <hr style="border-color: var(--border-subtle); margin: 20px 0;">
+                        <div style="display: flex; gap: 12px;">
+                            <button class="btn btn-outline" onclick="exportData()" style="flex: 1;">Export All
+                                Data</button>
+                            <button class="btn btn-danger" onclick="clearAllData()" style="flex: 1;">Reset Demo
+                                Data</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modals -->
+    <div class="modal-overlay" id="modal-overlay"></div>
+
+    <!-- Add Competitor Modal -->
+    <div class="modal" id="modal-add-competitor">
+        <div class="modal-header">
+            <h3>Add Competitor</h3>
+            <button class="modal-close" onclick="closeModal('modal-add-competitor')">&times;</button>
+        </div>
+        <form id="add-competitor-form" onsubmit="addCompetitor(event)">
+            <div class="modal-body">
+                <div class="form-group">
+                    <label class="form-label">Company Name *</label>
+                    <input type="text" class="form-input" id="comp-name" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Website</label>
+                    <input type="url" class="form-input" id="comp-website" placeholder="https://">
+                </div>
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label class="form-label">Industry</label>
+                        <input type="text" class="form-input" id="comp-industry">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Company Size</label>
+                        <select class="form-input" id="comp-size">
+                            <option value="">Select...</option>
+                            <option value="1-10">1-10</option>
+                            <option value="10-50">10-50</option>
+                            <option value="50-100">50-100</option>
+                            <option value="100-500">100-500</option>
+                            <option value="500-1000">500-1000</option>
+                            <option value="1000+">1000+</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Threat Level</label>
+                    <select class="form-input" id="comp-threat">
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option value="high">High</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Description</label>
+                    <textarea class="form-input" id="comp-description" rows="3"></textarea>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-outline"
+                    onclick="closeModal('modal-add-competitor')">Cancel</button>
+                <button type="submit" class="btn btn-primary">Add Competitor</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Add Battlecard Modal -->
+    <div class="modal modal-lg" id="modal-add-battlecard">
+        <div class="modal-header">
+            <h3>Create Battlecard</h3>
+            <button class="modal-close" onclick="closeModal('modal-add-battlecard')">&times;</button>
+        </div>
+        <form id="add-battlecard-form" onsubmit="addBattlecard(event)">
+            <div class="modal-body">
+                <div class="form-group">
+                    <label class="form-label">Competitor *</label>
+                    <select class="form-input" id="bc-competitor" required>
+                        <option value="">Select competitor...</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Title *</label>
+                    <input type="text" class="form-input" id="bc-title" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Overview</label>
+                    <textarea class="form-input" id="bc-overview" rows="2"></textarea>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Key Differentiators (one per line)</label>
+                    <textarea class="form-input" id="bc-differentiators" rows="3"></textarea>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Pricing Comparison</label>
+                    <textarea class="form-input" id="bc-pricing" rows="2"></textarea>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Win Tips (one per line)</label>
+                    <textarea class="form-input" id="bc-tips" rows="3"></textarea>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-outline"
+                    onclick="closeModal('modal-add-battlecard')">Cancel</button>
+                <button type="submit" class="btn btn-primary">Create Battlecard</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Add Deal Modal -->
+    <div class="modal" id="modal-add-deal">
+        <div class="modal-header">
+            <h3>Log Deal</h3>
+            <button class="modal-close" onclick="closeModal('modal-add-deal')">&times;</button>
+        </div>
+        <form id="add-deal-form" onsubmit="addDeal(event)">
+            <div class="modal-body">
+                <div class="form-group">
+                    <label class="form-label">Deal Name *</label>
+                    <input type="text" class="form-input" id="deal-name" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Competitor *</label>
+                    <select class="form-input" id="deal-competitor" required>
+                        <option value="">Select competitor...</option>
+                    </select>
+                </div>
+                <div class="form-row-2">
+                    <div class="form-group">
+                        <label class="form-label">Outcome *</label>
+                        <select class="form-input" id="deal-outcome" required>
+                            <option value="won">Won</option>
+                            <option value="lost">Lost</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Deal Value ($)</label>
+                        <input type="number" class="form-input" id="deal-value" min="0">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Notes</label>
+                    <textarea class="form-input" id="deal-notes" rows="2"></textarea>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-outline" onclick="closeModal('modal-add-deal')">Cancel</button>
+                <button type="submit" class="btn btn-primary">Log Deal</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- View Battlecard Modal -->
+    <div class="modal modal-lg" id="modal-view-battlecard">
+        <div class="modal-header">
+            <h3 id="view-bc-title">Battlecard</h3>
+            <button class="modal-close" onclick="closeModal('modal-view-battlecard')">&times;</button>
+        </div>
+        <div class="modal-body battlecard-view" id="battlecard-view-content">
+            <!-- Populated by JS -->
+        </div>
+        <div class="modal-footer">
+            <button class="btn btn-outline" onclick="closeModal('modal-view-battlecard')">Close</button>
+        </div>
+    </div>
+
+    <!-- Add Resource Modal -->
+    <div class="modal" id="modal-add-resource">
+        <div class="modal-header">
+            <h3>Add Knowledge Resource</h3>
+            <button class="modal-close" onclick="closeModal('modal-add-resource')">&times;</button>
+        </div>
+        <form id="add-resource-form" onsubmit="addResource(event)">
+            <div class="modal-body">
+                <div class="form-group">
+                    <label class="form-label">Title *</label>
+                    <input type="text" class="form-input" id="res-title" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Category</label>
+                    <select class="form-input" id="res-category">
+                        <option value="report">Market Report</option>
+                        <option value="playbook">Sales Playbook</option>
+                        <option value="analysis">Competitor Analysis</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <!-- File upload removed as per request -->
+                <div class="form-group">
+                    <label class="form-label">External Link *</label>
+                    <input type="url" class="form-input" id="res-link" placeholder="https://" required>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-outline" onclick="closeModal('modal-add-resource')">Cancel</button>
+                <button type="submit" class="btn btn-primary">Add Resource</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Invite Team Modal -->
+    <div class="modal" id="modal-invite-team">
+        <div class="modal-header">
+            <h3>Invite Team Member</h3>
+            <button class="modal-close" onclick="closeModal('modal-invite-team')">&times;</button>
+        </div>
+        <form id="invite-team-form" onsubmit="inviteMember(event)">
+            <div class="modal-body">
+                <div class="form-group">
+                    <label class="form-label">Email Address *</label>
+                    <input type="email" class="form-input" id="invite-email" required
+                        placeholder="colleague@company.com">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Role</label>
+                    <select class="form-input" id="invite-role">
+                        <option value="member">Member</option>
+                        <option value="admin">Admin</option>
+                    </select>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-outline" onclick="closeModal('modal-invite-team')">Cancel</button>
+                <button type="submit" class="btn btn-primary">Send Invitation</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Import CRM Modal -->
+    <div class="modal" id="modal-import-crm">
+        <div class="modal-header">
+            <h3>Import CRM Data</h3>
+            <button class="modal-close" onclick="closeModal('modal-import-crm')">&times;</button>
+        </div>
+        <form id="import-crm-form" onsubmit="importCRM(event)">
+            <div class="modal-body">
+                <div class="form-group">
+                    <label class="form-label">Select File (.csv or .doc)</label>
+                    <div class="file-upload-box" onclick="document.getElementById('crm-file').click()">
+                        <input type="file" id="crm-file" style="display: none;" accept=".csv,.doc,.docx"
+                            onchange="handleCRMFileSelect(this)" required>
+                        <div class="upload-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="17 8 12 3 7 8"></polyline>
+                                <line x1="12" y1="3" x2="12" y2="15"></line>
+                            </svg>
+                        </div>
+                        <p id="crm-file-label">Click to upload CRM export</p>
+                        <p class="text-sm text-muted">Supports .csv, .doc, .docx</p>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Import Type</label>
+                    <select class="form-input" id="import-type">
+                        <option value="deals">Deals & Opportunities</option>
+                        <option value="competitors">Competitors List</option>
+                        <option value="both">Both</option>
+                    </select>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-outline" onclick="closeModal('modal-import-crm')">Cancel</button>
+                <button type="submit" class="btn btn-primary">Import Data</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- NWC Connection Modal -->
+    <div class="modal" id="modal-nwc">
+        <div class="modal-header">
+            <h3>Connect Nostr Wallet</h3>
+            <button class="modal-close" onclick="closeModal('modal-nwc')">&times;</button>
+        </div>
+        <form id="nwc-form" onsubmit="connectNWC(event)">
+            <div class="modal-body">
+                <p class="text-sm text-muted mb-4">
+                    Enter your Nostr Wallet Connect (NWC) connection string. This allows Nexus to request payments
+                    directly from your Lightning wallet.
+                </p>
+                <div class="form-group">
+                    <label class="form-label">NWC Connection URI</label>
+                    <input type="text" class="form-input" id="nwc-uri" placeholder="nostr+walletconnect://..." required>
+                </div>
+                <div class="alert-box"
+                    style="background: rgba(99, 102, 241, 0.1); padding: 12px; border-radius: 6px; font-size: 0.85rem;">
+                    <strong>Tip:</strong> You can get this from your Breez or Alby wallet settings.
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-outline" onclick="closeModal('modal-nwc')">Cancel</button>
+                <button type="submit" class="btn btn-primary">Connect Wallet</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

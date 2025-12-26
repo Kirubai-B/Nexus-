@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Intel | AI-Powered Competitive Intelligence Platform</title>
+    <meta name="description"
+        content="Transform competitive chaos into winning strategies. Nexus Intel delivers real-time AI insights that help you outmaneuver competitors and close more deals.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Animated Background -->
+    <div class="bg-gradient"></div>
+    <div class="bg-grid"></div>
+    <div class="floating-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M20 4L36 12V28L20 36L4 28V12L20 4Z" stroke="url(#logo-gradient)" stroke-width="2"
+                            fill="none" />
+                        <path d="M20 12L28 16V24L20 28L12 24V16L20 12Z" fill="url(#logo-gradient)" />
+                        <defs>
+                            <linearGradient id="logo-gradient" x1="4" y1="4" x2="36" y2="36">
+                                <stop offset="0%" stop-color="#6366f1" />
+                                <stop offset="100%" stop-color="#a855f7" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                </div>
+                <span class="logo-text">Nexus<span class="logo-accent">Intel</span></span>
+            </a>
+            <div class="nav-links">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="#pricing" class="nav-link">Pricing</a>
+                <a href="#testimonials" class="nav-link">Customers</a>
+            </div>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-ghost">Sign In</a>
+                <a href="login.html" class="btn btn-primary">
+                    <span>Start 7-Day Free Trial</span>
+                    <svg class="btn-icon" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd"
+                            d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z"
+                            clip-rule="evenodd" />
+                    </svg>
+                </a>
+            </div>
+            <button class="mobile-menu-btn" id="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    <span>Powered by Advanced AI</span>
+                </div>
+                <h1 class="hero-title">
+                    <span class="title-line">Turn Competitive</span>
+                    <span class="title-line gradient-text">Chaos Into Wins</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Stop drowning in competitor data. Nexus Intel's AI analyzes thousands of signals
+                    in real-time, delivering the insights your team needs to close deals and crush the competition.
+                </p>
+                <div class="hero-cta">
+                    <a href="login.html" class="btn btn-primary btn-lg">
+                        <span>Start 7-Day Free Trial</span>
+                        <svg class="btn-icon" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd"
+                                d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z"
+                                clip-rule="evenodd" />
+                        </svg>
+                    </a>
+                    <a href="#" class="btn btn-glass btn-lg">
+                        <svg class="btn-icon-left" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd"
+                                d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z"
+                                clip-rule="evenodd" />
+                        </svg>
+                        <span>Watch Demo</span>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-value" data-count="500">0</span><span class="stat-suffix">+</span>
+                        <span class="stat-label">Enterprise Clients</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-value" data-count="2">0</span><span class="stat-suffix">M+</span>
+                        <span class="stat-label">Insights Delivered</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-value" data-count="43">0</span><span class="stat-suffix">%</span>
+                        <span class="stat-label">Win Rate Increase</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="dashboard-preview">
+                    <div class="dashboard-header">
+                        <div class="window-controls">
+                            <span class="control red"></span>
+                            <span class="control yellow"></span>
+                            <span class="control green"></span>
+                        </div>
+                        <div class="dashboard-tabs">
+                            <span class="tab active">Dashboard</span>
+                            <span class="tab">Competitors</span>
+                            <span class="tab">Battlecards</span>
+                        </div>
+                    </div>
+                    <div class="dashboard-content">
+                        <div class="dashboard-sidebar">
+                            <div class="sidebar-item active">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="3" y="3" width="7" height="7" />
+                                    <rect x="14" y="3" width="7" height="7" />
+                                    <rect x="14" y="14" width="7" height="7" />
+                                    <rect x="3" y="14" width="7" height="7" />
+                                </svg>
+                            </div>
+                            <div class="sidebar-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 20V10M6 20V4M18 20v-6" />
+                                </svg>
+                            </div>
+                            <div class="sidebar-item">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="3" />
+                                    <path
+                                        d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="dashboard-main">
+                            <div class="insight-card pulse-card">
+                                <div class="insight-header">
+                                    <span class="insight-icon">🔥</span>
+                                    <span class="insight-badge urgent">High Priority</span>
+                                </div>
+                                <p class="insight-text">Competitor X just launched a new pricing tier targeting your
+                                    enterprise segment</p>
+                                <div class="insight-meta">
+                                    <span>2 min ago</span>
+                                    <span class="insight-action">View Details →</span>
+                                </div>
+                            </div>
+                            <div class="chart-container">
+                                <div class="chart-header">
+                                    <span>Win Rate Trend</span>
+                                    <span class="chart-period">Last 90 days</span>
+                                </div>
+                                <div class="chart-visual">
+                                    <svg class="chart-line" viewBox="0 0 300 80" preserveAspectRatio="none">
+                                        <defs>
+                                            <linearGradient id="chart-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                                                <stop offset="0%" stop-color="rgba(99, 102, 241, 0.3)" />
+                                                <stop offset="100%" stop-color="rgba(99, 102, 241, 0)" />
+                                            </linearGradient>
+                                        </defs>
+                                        <path class="chart-area"
+                                            d="M0,60 Q50,55 75,45 T150,35 T225,20 T300,15 L300,80 L0,80 Z"
+                                            fill="url(#chart-gradient)" />
+                                        <path class="chart-path" d="M0,60 Q50,55 75,45 T150,35 T225,20 T300,15"
+                                            stroke="url(#logo-gradient)" stroke-width="2" fill="none" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="competitors-grid">
+                                <div class="competitor-card">
+                                    <div class="competitor-avatar">A</div>
+                                    <div class="competitor-info">
+                                        <span class="competitor-name">Acme Corp</span>
+                                        <span class="competitor-change up">+12%</span>
+                                    </div>
+                                </div>
+                                <div class="competitor-card">
+                                    <div class="competitor-avatar">B</div>
+                                    <div class="competitor-info">
+                                        <span class="competitor-name">Beta Inc</span>
+                                        <span class="competitor-change down">-5%</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="floating-card card-1">
+                    <div class="floating-card-icon">📊</div>
+                    <span>Real-time Analytics</span>
+                </div>
+                <div class="floating-card card-2">
+                    <div class="floating-card-icon">🤖</div>
+                    <span>AI-Powered</span>
+                </div>
+                <div class="floating-card card-3">
+                    <div class="floating-card-icon">⚡</div>
+                    <span>Instant Alerts</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted By Section -->
+    <section class="trusted-by">
+        <div class="container">
+            <p class="trusted-label">Trusted by innovative teams at</p>
+            <div class="logo-carousel">
+                <div class="logo-track">
+                    <div class="company-logo">Salesforce</div>
+                    <div class="company-logo">HubSpot</div>
+                    <div class="company-logo">Slack</div>
+                    <div class="company-logo">Zoom</div>
+                    <div class="company-logo">Shopify</div>
+                    <div class="company-logo">Stripe</div>
+                    <div class="company-logo">Notion</div>
+                    <div class="company-logo">Figma</div>
+                    <div class="company-logo">Salesforce</div>
+                    <div class="company-logo">HubSpot</div>
+                    <div class="company-logo">Slack</div>
+                    <div class="company-logo">Zoom</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Features</span>
+                <h2 class="section-title">Everything You Need to <span class="gradient-text">Win More Deals</span></h2>
+                <p class="section-subtitle">Our AI-powered platform monitors, analyzes, and delivers insights that give
+                    your team the competitive edge they need.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card feature-large">
+                    <div class="feature-visual">
+                        <div class="monitor-animation">
+                            <div class="monitor-ring ring-1"></div>
+                            <div class="monitor-ring ring-2"></div>
+                            <div class="monitor-ring ring-3"></div>
+                            <div class="monitor-center">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M12 6v6l4 2" />
+                                </svg>
+                            </div>
+                            <div class="monitor-dot dot-1"></div>
+                            <div class="monitor-dot dot-2"></div>
+                            <div class="monitor-dot dot-3"></div>
+                            <div class="monitor-dot dot-4"></div>
+                        </div>
+                    </div>
+                    <div class="feature-content">
+                        <div class="feature-icon-wrapper">
+                            <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2">
+                                <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z" />
+                                <circle cx="12" cy="12" r="3" />
+                            </svg>
+                        </div>
+                        <h3 class="feature-title">360° Competitor Monitoring</h3>
+                        <p class="feature-description">Track every move across websites, social media, reviews, job
+                            postings, patents, and more. Our AI never sleeps, so you never miss a beat.</p>
+                        <ul class="feature-list">
+                            <li><span class="check-icon">✓</span> 100+ data sources monitored</li>
+                            <li><span class="check-icon">✓</span> Real-time change detection</li>
+                            <li><span class="check-icon">✓</span> Automated categorization</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper purple">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M12 2a10 10 0 0 1 10 10c0 5.523-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2" />
+                            <path d="M12 2c3.5 0 6.5 4.477 6.5 10S15.5 22 12 22" />
+                            <path d="M2 12h20" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">AI-Powered Insights</h3>
+                    <p class="feature-description">Cut through the noise. Our AI surfaces what matters and explains why
+                        it's important to your business.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper cyan">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" />
+                            <path d="M9 9h6M9 13h6M9 17h4" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Dynamic Battlecards</h3>
+                    <p class="feature-description">Auto-updating sales playbooks that give your reps the perfect talking
+                        points for every competitor situation.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper orange">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M22 12h-4l-3 9L9 3l-3 9H2" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Win/Loss Analytics</h3>
+                    <p class="feature-description">Understand exactly why you win and lose. Our AI analyzes patterns to
+                        improve your competitive strategy.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper green">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" />
+                            <path d="M13.73 21a2 2 0 0 1-3.46 0" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Smart Alerts</h3>
+                    <p class="feature-description">Get notified about critical competitor moves instantly via Slack,
+                        email, or directly in your CRM.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon-wrapper pink">
+                        <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Knowledge Library</h3>
+                    <p class="feature-description">Centralize all competitive intel in one searchable hub. Your entire
+                        team stays aligned and informed.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">How It Works</span>
+                <h2 class="section-title">From Data to <span class="gradient-text">Decisive Action</span></h2>
+                <p class="section-subtitle">Three simple steps to transform your competitive intelligence workflow.</p>
+            </div>
+            <div class="steps-container">
+                <div class="step-line"></div>
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Connect Your Ecosystem</h3>
+                        <p class="step-description">Add your competitors and integrate with Salesforce, Slack, Gong, and
+                            more. Setup takes less than 10 minutes.</p>
+                    </div>
+                    <div class="step-visual">
+                        <div class="integration-icons">
+                            <div class="int-icon">
+                                <span>SF</span>
+                            </div>
+                            <div class="int-icon">
+                                <span>🔔</span>
+                            </div>
+                            <div class="int-icon">
+                                <span>📊</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3 class="step-title">AI Does the Heavy Lifting</h3>
+                        <p class="step-description">Our AI monitors 100+ sources 24/7, analyzes changes, and surfaces
+                            only what matters. Zero manual work required.</p>
+                    </div>
+                    <div class="step-visual">
+                        <div class="ai-processing">
+                            <div class="ai-core">
+                                <span>🧠</span>
+                            </div>
+                            <div class="ai-particles">
+                                <span></span><span></span><span></span><span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Win More Deals</h3>
+                        <p class="step-description">Your team gets real-time alerts, battlecards auto-update, and you
+                            close deals with confidence.</p>
+                    </div>
+                    <div class="step-visual">
+                        <div class="win-indicator">
+                            <svg viewBox="0 0 60 60">
+                                <circle class="win-circle-bg" cx="30" cy="30" r="26" stroke-width="4" fill="none" />
+                                <circle class="win-circle" cx="30" cy="30" r="26" stroke-width="4" fill="none" />
+                            </svg>
+                            <span class="win-text">+43%</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Section - Why We're Better -->
+    <section class="comparison" id="comparison">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">The Difference</span>
+                <h2 class="section-title">Why Teams Choose <span class="gradient-text">Nexus Intel</span></h2>
+                <p class="section-subtitle">See how we stack up against traditional competitive intelligence tools.</p>
+            </div>
+            <div class="comparison-table-wrapper">
+                <div class="comparison-table">
+                    <div class="comparison-header">
+                        <div class="comparison-cell feature-name"></div>
+                        <div class="comparison-cell competitor">
+                            <span class="competitor-label">Traditional CI Tools</span>
+                        </div>
+                        <div class="comparison-cell us highlight">
+                            <span class="us-label">Nexus Intel</span>
+                            <span class="recommended-badge">Recommended</span>
+                        </div>
+                    </div>
+                    <div class="comparison-row">
+                        <div class="comparison-cell feature-name">
+                            <span>AI-Powered Analysis</span>
+                        </div>
+                        <div class="comparison-cell competitor">
+                            <span class="status basic">Basic</span>
+                            <span class="detail">Simple keyword matching</span>
+                        </div>
+                        <div class="comparison-cell us highlight">
+                            <span class="status advanced">Advanced</span>
+                            <span class="detail">GPT-4 level understanding & context</span>
+                        </div>
+                    </div>
+                    <div class="comparison-row">
+                        <div class="comparison-cell feature-name">
+                            <span>Setup Time</span>
+                        </div>
+                        <div class="comparison-cell competitor">
+                            <span class="status negative">2-4 weeks</span>
+                            <span class="detail">Complex onboarding process</span>
+                        </div>
+                        <div class="comparison-cell us highlight">
+                            <span class="status positive">10 minutes</span>
+                            <span class="detail">Self-serve with guided setup</span>
+                        </div>
+                    </div>
+                    <div class="comparison-row">
+                        <div class="comparison-cell feature-name">
+                            <span>Real-time Alerts</span>
+                        </div>
+                        <div class="comparison-cell competitor">
+                            <span class="status negative">Daily digest</span>
+                            <span class="detail">Miss time-sensitive intel</span>
+                        </div>
+                        <div class="comparison-cell us highlight">
+                            <span class="status positive">Instant</span>
+                            <span class="detail">Sub-minute notification delivery</span>
+                        </div>
+                    </div>
+                    <div class="comparison-row">
+                        <div class="comparison-cell feature-name">
+                            <span>Battlecard Updates</span>
+                        </div>
+                        <div class="comparison-cell competitor">
+                            <span class="status negative">Manual</span>
+                            <span class="detail">Teams spend hours maintaining</span>
+                        </div>
+                        <div class="comparison-cell us highlight">
+                            <span class="status positive">Auto-updating</span>
+                            <span class="detail">AI keeps them fresh 24/7</span>
+                        </div>
+                    </div>
+                    <div class="comparison-row">
+                        <div class="comparison-cell feature-name">
+                            <span>User Experience</span>
+                        </div>
+                        <div class="comparison-cell competitor">
+                            <span class="status negative">Clunky</span>
+                            <span class="detail">Enterprise software from 2010</span>
+                        </div>
+                        <div class="comparison-cell us highlight">
+                            <span class="status positive">Delightful</span>
+                            <span class="detail">Modern, intuitive interface</span>
+                        </div>
+                    </div>
+                    <div class="comparison-row">
+                        <div class="comparison-cell feature-name">
+                            <span>Pricing Model</span>
+                        </div>
+                        <div class="comparison-cell competitor">
+                            <span class="status negative">$$$$$</span>
+                            <span class="detail">Per-seat pricing adds up fast</span>
+                        </div>
+                        <div class="comparison-cell us highlight">
+                            <span class="status positive">Transparent</span>
+                            <span class="detail">Flat rate, unlimited users</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Pricing</span>
+                <h2 class="section-title">Simple, <span class="gradient-text">Transparent Pricing</span></h2>
+                <p class="section-subtitle">Pay with crypto only. No hidden fees. Full access to all features.</p>
+            </div>
+            <div class="pricing-toggle">
+                <span class="toggle-label active" data-period="monthly">Monthly</span>
+                <div class="toggle-switch" id="pricing-toggle">
+                    <div class="toggle-slider"></div>
+                </div>
+                <span class="toggle-label" data-period="annual">Annual <span class="save-badge">Save 10%</span></span>
+            </div>
+            <div class="pricing-single">
+                <div class="pricing-card featured single-plan">
+                    <div class="popular-badge">7-Day Free Trial</div>
+                    <div class="pricing-header">
+                        <h3 class="plan-name">Complete Access</h3>
+                        <p class="plan-description">Everything you need to win more deals</p>
+                    </div>
+                    <div class="pricing-amount">
+                        <span class="currency">$</span>
+                        <span class="price" data-monthly="199" data-annual="180">199</span>
+                        <span class="period">/month</span>
+                    </div>
+                    <p class="billing-note" id="billing-note">Billed monthly</p>
+                    <div class="crypto-badges">
+                        <span class="crypto-badge btc">₿ Bitcoin</span>
+                        <span class="crypto-badge usdt">₮ USDT</span>
+                    </div>
+                    <p class="trial-note">Start with a free 7-day trial. Crypto payment only.</p>
+                    <ul class="plan-features">
+                        <li><span class="check">✓</span> <strong>Up to 3 team members</strong> per account</li>
+                        <li><span class="check">✓</span> Niche-based competitor discovery</li>
+                        <li><span class="check">✓</span> Unlimited competitors tracking</li>
+                        <li><span class="check">✓</span> Advanced AI-powered insights</li>
+                        <li><span class="check">✓</span> Dynamic auto-updating battlecards</li>
+                        <li><span class="check">✓</span> Real-time alerts (Slack, Email, CRM)</li>
+                        <li><span class="check">✓</span> Win/loss analytics</li>
+                        <li><span class="check">✓</span> Knowledge library with file uploads</li>
+                        <li><span class="check">✓</span> Salesforce & HubSpot integrations</li>
+                        <li><span class="check">✓</span> Priority support</li>
+                    </ul>
+                    <a href="login.html" class="btn btn-primary btn-block btn-lg">Start Your 7-Day Free Trial</a>
+                    <p class="guarantee-note">✨ Cancel anytime. No questions asked.</p>
+                    <p class="payment-note">💎 We accept Bitcoin (BTC) and USDT only. No fiat payments.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Testimonials</span>
+                <h2 class="section-title">Loved by <span class="gradient-text">Winning Teams</span></h2>
+                <p class="section-subtitle">Don't just take our word for it. Here's what our customers say.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <blockquote class="testimonial-quote">
+                        "Nexus Intel transformed how we compete. Our win rate jumped 35% in just 3 months. The AI
+                        insights are genuinely game-changing."
+                    </blockquote>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SM</div>
+                        <div class="author-info">
+                            <span class="author-name">Sarah Mitchell</span>
+                            <span class="author-role">VP of Sales, TechCorp</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card featured">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <blockquote class="testimonial-quote">
+                        "We tried three other CI platforms before finding Nexus. The difference is night and day. Setup
+                        was instant, the UI is beautiful, and the insights are actually actionable."
+                    </blockquote>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JC</div>
+                        <div class="author-info">
+                            <span class="author-name">James Chen</span>
+                            <span class="author-role">Head of Product Marketing, ScaleUp</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <blockquote class="testimonial-quote">
+                        "The auto-updating battlecards alone are worth the price. My team used to spend 10+ hours a week
+                        on maintenance. Now it's zero."
+                    </blockquote>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AR</div>
+                        <div class="author-info">
+                            <span class="author-name">Alex Rivera</span>
+                            <span class="author-role">Director of Sales Enablement, GrowthCo</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <div class="cta-glow"></div>
+                <h2 class="cta-title">Ready to Outcompete Everyone?</h2>
+                <p class="cta-subtitle">Join 500+ companies using Nexus Intel to win more deals. Start your 7-day free
+                    trial today—$199/month after, includes 3 team members. Pay with Bitcoin or USDT.</p>
+                <div class="cta-buttons">
+                    <a href="login.html" class="btn btn-white btn-lg">
+                        <span>Start 7-Day Free Trial</span>
+                        <svg class="btn-icon" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd"
+                                d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z"
+                                clip-rule="evenodd" />
+                        </svg>
+                    </a>
+                    <a href="#" class="btn btn-ghost-light btn-lg">Schedule Demo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 4L36 12V28L20 36L4 28V12L20 4Z" stroke="url(#logo-gradient-footer)"
+                                    stroke-width="2" fill="none" />
+                                <path d="M20 12L28 16V24L20 28L12 24V16L20 12Z" fill="url(#logo-gradient-footer)" />
+                                <defs>
+                                    <linearGradient id="logo-gradient-footer" x1="4" y1="4" x2="36" y2="36">
+                                        <stop offset="0%" stop-color="#6366f1" />
+                                        <stop offset="100%" stop-color="#a855f7" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <span class="logo-text">Nexus<span class="logo-accent">Intel</span></span>
+                    </a>
+                    <p class="footer-description">AI-powered competitive intelligence that helps you win more deals.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#">Features</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Integrations</a></li>
+                        <li><a href="#">Changelog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">API Reference</a></li>
+                        <li><a href="#">Status</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">GDPR</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Nexus Intel. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

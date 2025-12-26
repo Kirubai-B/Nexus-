@@ -1,0 +1,21 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build output
+dist/
+.vercel/
+
+# Local env
+.env
+.env.local
+
+# Editor directories
+.idea/
+.vscode/
+*.swp
